@@ -5,5 +5,5 @@ return [
     Symfony\Bundle\SecurityBundle\SecurityBundle::class => ['all' => true],
     Symfony\Bundle\MonologBundle\MonologBundle::class => ['all' => true],
     Islandora\Crayfish\Commons\CrayfishCommonsBundle::class => ['all' => true],
-    Lexik\Bundle\JWTAuthenticationBundle\LexikJWTAuthenticationBundle::class => ['all' => true],
+    Islandora\Crayfish\Commons\Syn\IslandoraCrayfishCommonsSynBundle::class => ['all' => true],
 ];
